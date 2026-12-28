@@ -1,7 +1,7 @@
-import casual from "@/assets/casual.jpg";
-import streetwear from "@/assets/streetwear.jpg";
-import pants from "@/assets/pants.jpg";
-import sleepwear from "@/assets/sleepwear.jpg";
+import casual from "@/assets/casual.webp";
+import streetwear from "@/assets/streetwear.webp";
+import pants from "@/assets/pants.webp";
+import sleepwear from "@/assets/sleepwear.webp";
 import { Button } from "@/components/ui/button";
 
 type Highlight = {

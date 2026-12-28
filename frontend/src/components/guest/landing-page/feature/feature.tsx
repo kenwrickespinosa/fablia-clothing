@@ -1,8 +1,4 @@
 import GuestLayout from "@/layouts/guest-layout";
-import bleach_wash_blue_resized from "../../../../../public/images/bleach_wash_blue_resized.webp";
-import cozy_jacket_women_cream_resized from "../../../../../public/images/cozy_jacket_women_cream_resized.webp";
-import poloshirt_men_blue_resized from "../../../../../public/images/poloshirt_men_blue_resized.webp";
-import polo_minimalist_cream_resized from "../../../../../public/images/polo_minimalist_cream_resized.webp";
 
 type Feature = {
   id: number,
@@ -11,10 +7,26 @@ type Feature = {
 }
 
 const FEATURE: Feature[] = [
-  { id: 1, img: bleach_wash_blue_resized, label: "Bleach Wash Blue" },
-  { id: 2, img: cozy_jacket_women_cream_resized, label: "Cozy Cream" },
-  { id: 3, img: poloshirt_men_blue_resized, label: "Polo Shirt Blue" },
-  { id: 4, img: polo_minimalist_cream_resized, label: "Minimalist Cream" },
+  {
+    id: 1,
+    img: "/images/bleach_wash_blue_resized.webp",
+    label: "Bleach Wash Blue",
+  },
+  {
+    id: 2,
+    img: "/images/cozy_jacket_women_cream_resized.webp",
+    label: "Cozy Cream",
+  },
+  {
+    id: 3,
+    img: "/images/poloshirt_men_blue_resized.webp",
+    label: "Polo Shirt Blue",
+  },
+  {
+    id: 4,
+    img: "/images/polo_minimalist_cream_resized.webp",
+    label: "Minimalist Cream",
+  },
 ];
 
 export default function Feature() {

@@ -1,6 +1,6 @@
 import Feature from "@/components/guest/landing-page/feature/feature";
 import Footer from "@/components/guest/landing-page/footer/footer";
-import ChatWidget from "@/components/guest/landing-page/hero/chat-widget/chat-widget";
+import ChatWidget from "@/components/guest/landing-page/chat-widget/chat-widget";
 import Hero from "@/components/guest/landing-page/hero/hero";
 import Highlight from "@/components/guest/landing-page/highlight/highlight";
 import Navbar from "@/components/guest/landing-page/navbar/navbar";

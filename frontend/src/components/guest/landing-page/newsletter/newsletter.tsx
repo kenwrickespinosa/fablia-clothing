@@ -1,7 +1,7 @@
-import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import GuestLayout from "@/layouts/guest-layout";
 import { Sparkles, Lightbulb, Truck, BadgePercent } from "lucide-react";
+import SubscribeAlert from "./subscribe-alert";
 
 export default function Newsletter() {
   return (
@@ -21,7 +21,7 @@ export default function Newsletter() {
               autoComplete="off"
               className="h-16 shadow-lg"
             />
-            <Button className="cursor-pointer self-end h-12 md:h-16">Subscribe</Button>
+            <SubscribeAlert />
           </span>
         </div>
 
