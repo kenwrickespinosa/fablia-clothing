@@ -110,6 +110,7 @@ export default function ChatWidget() {
             <InputGroup>
               <InputGroupInput
                 value={userInput}
+                autoComplete="off"
                 placeholder={loading ? "Please wait" : "Reply"}
                 disabled={loading}
                 onChange={(e) => setUserInput(e.target.value)}
