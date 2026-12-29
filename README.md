@@ -7,6 +7,8 @@ A clothing store landing page focused primarily on implementing an AI-powered Sh
 
 **Already have existing sample data.**
 
+https://github.com/user-attachments/assets/9c3dd510-0599-455b-95b4-747602f40976
+
 ## Features
 
 - AI assistant that answers only from store info and product list
